@@ -1,5 +1,7 @@
 # Sistema de Gamers
 
+[Abrir projeto na Netlify](https://neon-cactus-8cb908.netlify.app/)
+
 Atividade de lógica de programação do Programa Trilhas. As versões para navegador e terminal compartilham as mesmas funções de cadastro, busca linear, atualização de pontos, exclusão e cálculo de média.
 
 ## Navegador
