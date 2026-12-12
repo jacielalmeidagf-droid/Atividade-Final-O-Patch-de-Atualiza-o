@@ -12,6 +12,7 @@ function mostrarMenu() {
     console.log("4 - Cálculo da Media da Equipe");
     console.log("5 - Atualizar Pontos");
     console.log("6 - Sair");
+    console.log("7 - Buscar jogador");
 }
 
 function mostraEquipe() {
@@ -111,6 +112,19 @@ function atualizarPontuacao() {
     }
 }
 
+function buscarJogador() {
+    const nome = prompt("Digite o nome do jogador: ").trim();
+
+    for (const jogador of time) {
+        if (jogador.nome === nome) {
+            console.log(jogador.nome + " | Função: " + jogador.funcao + " | Pontuação: " + jogador.pontuacao);
+            return;
+        }
+    }
+
+    console.log("Jogador não encontrado.");
+}
+
 while (continuar === true) {
     mostrarMenu();
 
@@ -128,6 +142,8 @@ while (continuar === true) {
         atualizarPontuacao();
     } else if (opcao === "6") {
         continuar = false;
+    } else if (opcao === "7") {
+        buscarJogador();
     } else {
         console.log("Opção invalida, digite outra opção...");
     }
