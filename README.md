@@ -1,26 +1,24 @@
 # Sistema de Gamers
 
-Atividade de lógica de programação do Programa Trilhas do Maranhão. O sistema roda no terminal e mantém em memória uma lista de jogadores com nome, função e pontuação.
+Atividade de lógica de programação do Programa Trilhas. As versões para navegador e terminal compartilham as mesmas funções de cadastro, busca linear, atualização de pontos, exclusão e cálculo de média.
 
-## Funcionalidades
+## Navegador
 
-- Cadastrar e excluir jogadores.
-- Listar os integrantes da equipe.
-- Buscar um jogador pelo nome com busca linear.
-- Calcular a média da pontuação.
-- Adicionar pontos a um jogador cadastrado.
+A página aceita cadastros individuais e guarda a equipe no navegador. Para executar localmente, sirva a pasta `web` por HTTP. Por exemplo, com Python instalado, execute na raiz do projeto:
 
-## Tecnologias
+```sh
+python -m http.server 8000 --directory web --bind 127.0.0.1
+```
 
-JavaScript, Node.js e `prompt-sync` para ler as entradas no terminal.
+Abra `http://127.0.0.1:8000/`.
 
-## Como executar
+## Terminal
 
-Instale o Node.js com npm. Na pasta do repositório, execute:
+Com Node.js e npm instalados, execute na raiz do projeto:
 
-```bash
+```sh
 npm install --no-save --no-package-lock prompt-sync
 node sistema-gamers.js
 ```
 
-Escolha uma opção pelo número no menu. A opção **6** encerra o programa. A lista é reiniciada a cada execução.
+A opção **6** encerra o programa. A equipe do terminal fica em memória durante a execução.

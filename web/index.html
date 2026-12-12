@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sistema de Gamers</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.mjs"></script>
+</head>
+<body>
+    <main class="pagina">
+        <h1>Sistema de Gamers</h1>
+        <p class="subtitulo">Cadastre jogadores e acompanhe a pontuação da equipe.</p>
+        <p id="aviso" role="status" aria-live="polite"></p>
+        <div class="colunas">
+            <section class="painel">
+                <h2>Novo jogador</h2>
+                <form id="cadastro" class="campos">
+                    <label>Nome<input name="nome" required maxlength="60"></label>
+                    <label>Função<input name="funcao" required maxlength="60"></label>
+                    <label>Pontuação inicial<input name="pontuacao" type="number" min="0" step="any" value="0" required></label>
+                    <button type="submit" class="principal">Cadastrar jogador</button>
+                </form>
+            </section>
+            <section class="painel">
+                <h2>Equipe</h2>
+                <p>Média da equipe <strong id="media">—</strong></p>
+                <form id="busca" class="campos">
+                    <label>Buscar nome completo<input name="nome" type="search" maxlength="60"></label>
+                    <div class="acoes">
+                        <button type="submit">Buscar jogador</button>
+                        <button type="reset">Mostrar todos</button>
+                    </div>
+                </form>
+                <p id="vazio" class="vazio">Cadastre um jogador para começar.</p>
+                <ul id="plantel" class="lista"></ul>
+            </section>
+        </div>
+        <template id="modelo-jogador">
+            <li class="item">
+                <h3></h3>
+                <p class="dados"></p>
+                <form class="acoes">
+                    <label>Pontos a somar<input type="number" name="pontos" step="any" min="0" required></label>
+                    <div class="acoes">
+                        <button type="submit">Somar</button>
+                        <button type="button" class="remover">Remover jogador</button>
+                    </div>
+                </form>
+            </li>
+        </template>
+        <noscript>Ative o JavaScript para gerenciar a equipe.</noscript>
+    </main>
+</body>
+</html>
